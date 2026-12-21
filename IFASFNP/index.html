@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Basic Page Needs
+	================================================== -->
+	<meta charset="utf-8">
+	<title>Add Color to Life | UF/IFAS Extension Family Nutrition Program</title>
+	<meta name="description" content="Tasty recipes, savings hacks and food storage tips from the UF/IFAS Extension Family Nutrition Program.">
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+	================================================== -->
+	<link rel="stylesheet" href="https://use.typekit.net/jiz3evp.css"><!-- Adobe Fonts kit: the script headline font -->
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css?v=1">
+	<link rel="stylesheet" href="css/site.css?v=1">
+
+	<script src="js/jquery.js"></script>
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=1"></script>
+</head>
+<body>
+
+<!-- Header
+================================================== -->
+<div class="header site-header">
+	<div class="uk-container-alt">
+		<div class="uk-flex-middle uk-grid-small" uk-grid>
+			<div class="uk-width-expand uk-width-auto@m">
+				<a href="index.html" class="logo-chip"><img src="images/logo-card-whole.png" class="logo" alt="UF/IFAS Extension Family Nutrition Program"></a>
+			</div>
+			<div class="uk-width-expand uk-visible@m">
+				<ul class="site-nav">
+					<li><a href="#recipes" uk-scroll="offset: 20">Recipes</a></li>
+					<li><a href="#savings" uk-scroll="offset: 20">Savings Hacks</a></li>
+					<li><a href="#storage" uk-scroll="offset: 20">Storage Tips</a></li>
+					<li><a href="#signup" uk-scroll="offset: 20">Get Tips</a></li>
+				</ul>
+			</div>
+			<div class="uk-width-auto uk-hidden@m">
+				<a href="#mobile-menu" class="menu-toggle" uk-toggle aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.6"></span></a>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<ul class="uk-nav mobile-nav">
+			<li><a href="#recipes" uk-scroll="offset: 20" uk-toggle="target: #mobile-menu">Recipes</a></li>
+			<li><a href="#savings" uk-scroll="offset: 20" uk-toggle="target: #mobile-menu">Savings Hacks</a></li>
+			<li><a href="#storage" uk-scroll="offset: 20" uk-toggle="target: #mobile-menu">Storage Tips</a></li>
+			<li><a href="#signup" uk-scroll="offset: 20" uk-toggle="target: #mobile-menu">Get Tips</a></li>
+		</ul>
+	</div>
+</div>
+
+
+<!-- Hero
+================================================== -->
+<div class="hero-wrap">
+	<div class="hero-photo" role="img" aria-label="A table full of colorful vegetables, eggs, cheese and grains"></div>
+	<div class="hero-shade"></div>
+	<div class="uk-container-alt hero-inner">
+		<div class="uk-grid-large uk-flex-middle" uk-grid>
+			<div class="uk-width-1-1 uk-width-1-2@m">
+				<h1 class="hero-title" uk-scrollspy="cls: uk-animation-fade; delay: 200"><span>Add</span> <span class="font-secondary">Color</span> <span>to Life</span></h1>
+			</div>
+			<div class="uk-width-1-1 uk-width-1-2@m">
+				<div class="hero-signup" uk-scrollspy="cls: uk-animation-fade; delay: 400">
+					<h2 class="hero-signup-title">Get simple, quick tips now and then.</h2>
+					<!-- Put your email service address (Mailchimp, Constant Contact, Formspree...) in action="" -->
+					<form class="signup-form signup-form-dark" id="hero-signup" action="" method="post" novalidate>
+						<label for="hero-signup-email" class="uk-hidden">Email address</label>
+						<div class="signup-row">
+							<input class="uk-input signup-input" type="email" id="hero-signup-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+							<button type="submit" class="uk-button signup-btn">Submit</button>
+						</div>
+						<p class="signup-error" hidden>Please enter a valid email address.</p>
+						<p class="signup-thanks" hidden>Thanks! You&rsquo;re signed up for simple, quick tips.</p>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Intro
+================================================== -->
+<div class="uk-section uk-section-small intro">
+	<div class="uk-container uk-text-center">
+		<h2 class="intro-title"><span class="font-secondary">Bringing You</span> <span class="intro-sub">Helpful Resources</span></h2>
+	</div>
+</div>
+
+
+<!-- Recipes (click a photo or the eye to open the recipe; the heart "likes" it in this browser)
+================================================== -->
+<div id="recipes" class="uk-section border-top border-bottom primary">
+	<div class="uk-container">
+		<h2 class="section-title">Tasty Recipes</h2>
+		<div class="uk-child-width-1-1 uk-child-width-1-3@s uk-grid-match food-grid" uk-grid>
+			<div>
+				<div class="food-card">
+					<a href="#modal-apple-nachos" uk-toggle class="food-card-img" aria-label="View the Apple Nachos recipe"><img src="images/web/apple-nachos.jpg" alt="Apple Nachos"></a>
+					<div class="food-card-bar">
+						<a href="#modal-apple-nachos" uk-toggle class="food-card-title">Apple Nachos</a>
+						<div class="food-card-actions">
+							<button type="button" class="like-btn" data-like="apple-nachos" aria-pressed="false" aria-label="Like Apple Nachos"><span uk-icon="icon: heart"></span></button>
+							<a href="#modal-apple-nachos" uk-toggle class="view-btn" aria-label="View Apple Nachos"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M1.5 10S5 4 10 4s8.5 6 8.5 6-3.5 6-8.5 6S1.5 10 1.5 10z"/><circle fill="none" stroke="currentColor" stroke-width="1.2" cx="10" cy="10" r="3"/></svg></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="food-card">
+					<a href="#modal-sausage-veggies" uk-toggle class="food-card-img" aria-label="View the One Pan Sausage &amp; Veggies recipe"><img src="images/web/sausage-and-veggies.jpg" alt="One Pan Sausage &amp; Veggies"></a>
+					<div class="food-card-bar">
+						<a href="#modal-sausage-veggies" uk-toggle class="food-card-title">One Pan Sausage &amp; Veggies</a>
+						<div class="food-card-actions">
+							<button type="button" class="like-btn" data-like="sausage-veggies" aria-pressed="false" aria-label="Like One Pan Sausage &amp; Veggies"><span uk-icon="icon: heart"></span></button>
+							<a href="#modal-sausage-veggies" uk-toggle class="view-btn" aria-label="View One Pan Sausage &amp; Veggies"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M1.5 10S5 4 10 4s8.5 6 8.5 6-3.5 6-8.5 6S1.5 10 1.5 10z"/><circle fill="none" stroke="currentColor" stroke-width="1.2" cx="10" cy="10" r="3"/></svg></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="food-card">
+					<a href="#modal-smoothie" uk-toggle class="food-card-img" aria-label="View the Smoothie for the Family recipe"><img src="images/web/smoothie.jpg" alt="Smoothie for the Family"></a>
+					<div class="food-card-bar">
+						<a href="#modal-smoothie" uk-toggle class="food-card-title">Smoothie for the Family</a>
+						<div class="food-card-actions">
+							<button type="button" class="like-btn" data-like="smoothie" aria-pressed="false" aria-label="Like Smoothie for the Family"><span uk-icon="icon: heart"></span></button>
+							<a href="#modal-smoothie" uk-toggle class="view-btn" aria-label="View Smoothie for the Family"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M1.5 10S5 4 10 4s8.5 6 8.5 6-3.5 6-8.5 6S1.5 10 1.5 10z"/><circle fill="none" stroke="currentColor" stroke-width="1.2" cx="10" cy="10" r="3"/></svg></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="modal-apple-nachos" class="uk-modal-container recipe-modal" uk-modal>
+	<div class="uk-modal-dialog uk-modal-body">
+		<button class="uk-modal-close-default" type="button" uk-close aria-label="Close"></button>
+		<div class="uk-grid-large" uk-grid>
+			<div class="uk-width-2-5@m">
+				<img src="images/web/apple-nachos.jpg" alt="Apple Nachos" class="modal-img">
+				<h4 class="modal-sub">Nutrition Facts</h4>
+				<table class="nutrition-table">
+						<tr><th>Servings per container</th><td>2</td></tr>
+						<tr><th>Serving size</th><td>186g</td></tr>
+						<tr><th>Calories</th><td>470</td></tr>
+						<tr><th>Total fat</th><td>33g (42%)</td></tr>
+						<tr><th>Saturated fat</th><td>10g (49%)</td></tr>
+						<tr><th>Trans fat</th><td>0g</td></tr>
+						<tr><th>Cholesterol</th><td>0mg (0%)</td></tr>
+						<tr><th>Sodium</th><td>15mg (0%)</td></tr>
+						<tr><th>Total carbohydrate</th><td>44g (16%)</td></tr>
+						<tr><th>Dietary fiber</th><td>8g (28%)</td></tr>
+						<tr><th>Total sugars</th><td>31g</td></tr>
+						<tr><th>Added sugars</th><td>16g (32%)</td></tr>
+						<tr><th>Protein</th><td>12g (23%)</td></tr>
+						<tr><th>Vitamin D</th><td>0mcg (0%)</td></tr>
+						<tr><th>Calcium</th><td>80mcg (6%)</td></tr>
+						<tr><th>Iron</th><td>3mg (18%)</td></tr>
+						<tr><th>Potassium</th><td>500mg (11%)</td></tr>
+				</table>
+			</div>
+			<div class="uk-width-expand@m">
+				<h2 class="uk-modal-title">Apple Nachos</h2>
+				<div class="recipe-times"><span><strong>Prep time:</strong> TBD</span><span><strong>Cooking time:</strong> TBD</span></div>
+				<h4 class="modal-sub">Ingredients</h4>
+				<ul class="ingredient-list">
+					<li>2 cup slices raw apples with skin</li>
+					<li>1/4 cup peanut butter, smooth style, without salt</li>
+					<li>1/4 cup Hershey&rsquo;s Special Dark Chocolate Chips</li>
+					<li>1/4 cup slivered almonds</li>
+					<li>1 tsp ground cinnamon</li>
+				</ul>
+				<h4 class="modal-sub">Instructions</h4>
+				<ol class="step-list">
+					<li>Wash and slice apples however you prefer.</li>
+					<li>Microwave nut butter for about 20&ndash;30 seconds.</li>
+					<li>On a serving plate, lay your apple slices in a single layer around the outside edge.</li>
+					<li>Then layer another small layer over those but towards the inside center of the plate (like shown in the picture above).</li>
+					<li>Drizzle the nut butter in a circular motion, from the middle of the plate to the outside edge.</li>
+					<li>Top with chocolate chips, almonds, and a sprinkle of cinnamon (or whatever you&rsquo;ve chosen to use as your toppings).</li>
+				</ol>
+			</div>
+		</div>
+	</div>
+</div>
+<div id="modal-sausage-veggies" class="uk-modal-container recipe-modal" uk-modal>
+	<div class="uk-modal-dialog uk-modal-body">
+		<button class="uk-modal-close-default" type="button" uk-close aria-label="Close"></button>
+		<div class="uk-grid-large" uk-grid>
+			<div class="uk-width-2-5@m">
+				<img src="images/web/sausage-and-veggies.jpg" alt="One Pan Sausage &amp; Veggies" class="modal-img">
+			</div>
+			<div class="uk-width-expand@m">
+				<h2 class="uk-modal-title">One Pan Sausage &amp; Veggies</h2>
+				<div class="recipe-times"><span><strong>Prep time:</strong> 10 minutes</span><span><strong>Cooking time:</strong> 30 minutes</span></div>
+				<h4 class="modal-sub">Ingredients</h4>
+				<ul class="ingredient-list">
+					<li>2 mild Italian sausages</li>
+					<li>1 medium sweet potato</li>
+					<li>1/3 sweet onion</li>
+					<li>1 red bell pepper</li>
+					<li>1 small apple</li>
+					<li>1/2 tsp dried rosemary</li>
+					<li>2 tbsp cooking oil</li>
+				</ul>
+				<h4 class="modal-sub">Instructions</h4>
+				<ol class="step-list">
+					<li>Cut sausage, sweet potato, onion, pepper, and apple into bite-size pieces and place into a baking dish. Add rosemary and drizzle with oil.</li>
+					<li>Bake at 375&deg;F until sausage is cooked and you can pierce the sweet potato easily with a fork, about 30 minutes.</li>
+				</ol>
+			</div>
+		</div>
+	</div>
+</div>
+<div id="modal-smoothie" class="uk-modal-container recipe-modal" uk-modal>
+	<div class="uk-modal-dialog uk-modal-body">
+		<button class="uk-modal-close-default" type="button" uk-close aria-label="Close"></button>
+		<div class="uk-grid-large" uk-grid>
+			<div class="uk-width-2-5@m">
+				<img src="images/web/smoothie.jpg" alt="Smoothie for the Family" class="modal-img">
+				<h4 class="modal-sub">Nutrition Facts</h4>
+				<table class="nutrition-table">
+						<tr><th>Yield</th><td>1</td></tr>
+						<tr><th>Serving size</th><td>1</td></tr>
+						<tr><th>Calories</th><td>437</td></tr>
+						<tr><th>Total fat</th><td>4g</td></tr>
+						<tr><th>Saturated fat</th><td>0g</td></tr>
+						<tr><th>Trans fat</th><td>0g</td></tr>
+						<tr><th>Unsaturated fat</th><td>3g</td></tr>
+						<tr><th>Cholesterol</th><td>5mg</td></tr>
+						<tr><th>Sodium</th><td>176mg</td></tr>
+						<tr><th>Carbohydrates</th><td>76g</td></tr>
+						<tr><th>Fiber</th><td>11g</td></tr>
+						<tr><th>Sugar</th><td>40g</td></tr>
+						<tr><th>Protein</th><td>31g</td></tr>
+				</table>
+			</div>
+			<div class="uk-width-expand@m">
+				<h2 class="uk-modal-title">Smoothie for the Family</h2>
+				<div class="recipe-times"><span><strong>Prep time:</strong> 2 minutes</span><span><strong>Cooking time:</strong> 2 minutes</span></div>
+				<h4 class="modal-sub">Ingredients</h4>
+				<ul class="ingredient-list">
+					<li>1 cup rice milk</li>
+					<li>1 cup kale</li>
+					<li>1 banana</li>
+					<li>&frac12; cup blueberries</li>
+					<li>&frac12; cup strawberries</li>
+					<li>1 scoop plant-based protein powder</li>
+					<li>1 teaspoon liquid ionic minerals</li>
+				</ul>
+				<h4 class="modal-sub">Instructions</h4>
+				<ol class="step-list">
+					<li>Add the ingredients to your blender and blend for about 1 minute until you reach your desired consistency.</li>
+					<li>You may use additional berries as toppers.</li>
+				</ol>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Savings Hacks (click a topic to open it)
+================================================== -->
+<div id="savings" class="uk-section uk-section-default">
+	<div class="uk-container">
+		<div class="uk-grid-large uk-flex-middle" uk-grid>
+			<div class="uk-width-1-1 uk-width-3-5@m">
+				<img src="images/web/savings-hack.jpg" alt="A family grilling dinner outdoors" class="savings-img">
+			</div>
+			<div class="uk-width-1-1 uk-width-expand@m">
+				<h2 class="section-title">Savings Hacks</h2>
+				<ul class="savings-list" uk-accordion>
+				<li>
+					<a class="uk-accordion-title" href="#">Best Days To Shop</a>
+					<div class="uk-accordion-content"><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p></div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href="#">Optimizing Coupons</a>
+					<div class="uk-accordion-content"><p>Plan meals around what&rsquo;s on sale, then check the store app and weekly flyer for digital coupons before you go.</p></div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href="#">Ins &amp; Outs of Supermarkets</a>
+					<div class="uk-accordion-content"><p>Compare the unit price on the shelf tag, and look at store brands &mdash; they are often the same quality for less.</p></div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href="#">Produce Secrets</a>
+					<div class="uk-accordion-content"><p>Buy fruits and vegetables that are in season. Frozen and canned produce (with no added sugar or salt) is just as nutritious and lasts longer.</p></div>
+				</li>
+				<li>
+					<a class="uk-accordion-title" href="#">Avoid Grocery Traps</a>
+					<div class="uk-accordion-content"><p>Shop with a list, try not to shop hungry, and remember that the end-of-aisle displays aren&rsquo;t always the best deals.</p></div>
+				</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Food Storage Tips
+     Tips are standard USDA/FDA food-safety guidance - have the nutrition team review the wording.
+================================================== -->
+<div id="storage" class="uk-section border-top border-bottom primary">
+	<div class="uk-container">
+		<h2 class="section-title">Food Storage Tips</h2>
+		<div class="uk-child-width-1-1 uk-child-width-1-3@s uk-grid-match food-grid" uk-grid>
+			<div>
+				<div class="food-card">
+					<a href="#modal-berries" uk-toggle class="food-card-img" aria-label="View the Prepping Berries for Storage recipe"><img src="images/web/berries.jpg" alt="Prepping Berries for Storage"></a>
+					<div class="food-card-bar">
+						<a href="#modal-berries" uk-toggle class="food-card-title">Prepping Berries for Storage</a>
+						<div class="food-card-actions">
+							<button type="button" class="like-btn" data-like="berries" aria-pressed="false" aria-label="Like Prepping Berries for Storage"><span uk-icon="icon: heart"></span></button>
+							<a href="#modal-berries" uk-toggle class="view-btn" aria-label="View Prepping Berries for Storage"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M1.5 10S5 4 10 4s8.5 6 8.5 6-3.5 6-8.5 6S1.5 10 1.5 10z"/><circle fill="none" stroke="currentColor" stroke-width="1.2" cx="10" cy="10" r="3"/></svg></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="food-card">
+					<a href="#modal-washing" uk-toggle class="food-card-img" aria-label="View the Washing Veggies recipe"><img src="images/web/washing-veggies.jpg" alt="Washing Veggies"></a>
+					<div class="food-card-bar">
+						<a href="#modal-washing" uk-toggle class="food-card-title">Washing Veggies</a>
+						<div class="food-card-actions">
+							<button type="button" class="like-btn" data-like="washing" aria-pressed="false" aria-label="Like Washing Veggies"><span uk-icon="icon: heart"></span></button>
+							<a href="#modal-washing" uk-toggle class="view-btn" aria-label="View Washing Veggies"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M1.5 10S5 4 10 4s8.5 6 8.5 6-3.5 6-8.5 6S1.5 10 1.5 10z"/><circle fill="none" stroke="currentColor" stroke-width="1.2" cx="10" cy="10" r="3"/></svg></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="food-card">
+					<a href="#modal-storage" uk-toggle class="food-card-img" aria-label="View the Storage Tips recipe"><img src="images/web/storage-tips.jpg" alt="Storage Tips"></a>
+					<div class="food-card-bar">
+						<a href="#modal-storage" uk-toggle class="food-card-title">Storage Tips</a>
+						<div class="food-card-actions">
+							<button type="button" class="like-btn" data-like="storage" aria-pressed="false" aria-label="Like Storage Tips"><span uk-icon="icon: heart"></span></button>
+							<a href="#modal-storage" uk-toggle class="view-btn" aria-label="View Storage Tips"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M1.5 10S5 4 10 4s8.5 6 8.5 6-3.5 6-8.5 6S1.5 10 1.5 10z"/><circle fill="none" stroke="currentColor" stroke-width="1.2" cx="10" cy="10" r="3"/></svg></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="modal-berries" class="tip-modal" uk-modal>
+	<div class="uk-modal-dialog uk-modal-body">
+		<button class="uk-modal-close-default" type="button" uk-close aria-label="Close"></button>
+		<img src="images/web/berries.jpg" alt="Prepping Berries for Storage" class="modal-img">
+		<h2 class="uk-modal-title">Prepping Berries for Storage</h2>
+		<ul class="tip-list">
+					<li>Sort berries as soon as you get home and remove any that are soft or moldy.</li>
+					<li>Store them unwashed in the refrigerator, in a container lined with a paper towel.</li>
+					<li>Rinse berries under cool running water just before eating &mdash; washing them early makes them spoil faster.</li>
+					<li>Eat within a few days for the best flavor.</li>
+		</ul>
+	</div>
+</div>
+<div id="modal-washing" class="tip-modal" uk-modal>
+	<div class="uk-modal-dialog uk-modal-body">
+		<button class="uk-modal-close-default" type="button" uk-close aria-label="Close"></button>
+		<img src="images/web/washing-veggies.jpg" alt="Washing Veggies" class="modal-img">
+		<h2 class="uk-modal-title">Washing Veggies</h2>
+		<ul class="tip-list">
+					<li>Wash your hands for 20 seconds before handling fresh produce.</li>
+					<li>Rinse fruits and vegetables under cool running water. Soap or bleach is not needed.</li>
+					<li>Scrub firm produce such as potatoes, carrots and melons with a clean vegetable brush.</li>
+					<li>Wash produce even if you plan to peel it, then dry it with a clean towel.</li>
+		</ul>
+	</div>
+</div>
+<div id="modal-storage" class="tip-modal" uk-modal>
+	<div class="uk-modal-dialog uk-modal-body">
+		<button class="uk-modal-close-default" type="button" uk-close aria-label="Close"></button>
+		<img src="images/web/storage-tips.jpg" alt="Storage Tips" class="modal-img">
+		<h2 class="uk-modal-title">Storage Tips</h2>
+		<ul class="tip-list">
+					<li>Keep your refrigerator at 40&deg;F or below.</li>
+					<li>Store raw meat, poultry and seafood in sealed containers on the bottom shelf.</li>
+					<li>Use the &ldquo;first in, first out&rdquo; rule: move older food to the front.</li>
+					<li>Keep potatoes and onions in a cool, dark place &mdash; but not together.</li>
+					<li>Label leftovers with the date and eat them within 3&ndash;4 days.</li>
+		</ul>
+	</div>
+</div>
+
+
+<!-- Email sign-up
+================================================== -->
+<div id="signup" class="signup-band">
+	<div class="signup-photo" role="img" aria-label="A father and daughter cooking together"></div>
+	<div class="uk-container-alt signup-inner">
+		<div class="signup-box">
+			<h2 class="signup-title">Get simple, quick tips now and then.</h2>
+			<p class="signup-text">Recipes, money-saving ideas and food tips &mdash; straight to your inbox.</p>
+			<form class="signup-form" id="bottom-signup" action="" method="post" novalidate>
+						<label for="bottom-signup-email" class="uk-hidden">Email address</label>
+						<div class="signup-row">
+							<input class="uk-input signup-input" type="email" id="bottom-signup-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+							<button type="submit" class="uk-button signup-btn">Submit</button>
+						</div>
+						<p class="signup-error" hidden>Please enter a valid email address.</p>
+						<p class="signup-thanks" hidden>Thanks! You&rsquo;re signed up for simple, quick tips.</p>
+					</form>
+		</div>
+	</div>
+</div>
+
+
+<!-- Footer
+================================================== -->
+<div class="footer uk-section uk-section-dark">
+	<div class="uk-container-alt">
+		<div class="uk-grid-large" uk-grid>
+			<div class="uk-width-1-1 uk-width-1-3@m">
+				<a href="index.html" class="logo-chip footer-logo"><img src="images/logo-card-whole.png" alt="UF/IFAS Extension Family Nutrition Program"></a>
+				<p class="footer-tag">Grow &middot; Shop &middot; Cook &middot; Eat</p>
+			</div>
+			<div class="uk-width-1-1 uk-width-expand@m">
+				<div class="uk-child-width-1-1 uk-child-width-1-3@s" uk-grid>
+					<div>
+						<h5>On This Page</h5>
+						<ul class="uk-list">
+							<li><a href="#recipes" uk-scroll>Recipes</a></li>
+							<li><a href="#savings" uk-scroll>Savings Hacks</a></li>
+							<li><a href="#storage" uk-scroll>Storage Tips</a></li>
+							<li><a href="#signup" uk-scroll>Get Tips</a></li>
+						</ul>
+					</div>
+					<div>
+						<h5>UF/IFAS Extension</h5>
+						<ul class="uk-list">
+							<li><a href="https://sfyl.ifas.ufl.edu/find-your-local-office/" target="_blank" rel="noopener">Find Your Local Office</a></li>
+							<li><a href="https://sfyl.ifas.ufl.edu/" target="_blank" rel="noopener">Solutions for Your Life</a></li>
+							<li><a href="https://edis.ifas.ufl.edu/" target="_blank" rel="noopener">Ask IFAS (EDIS)</a></li>
+							<li><a href="https://ifas.ufl.edu/" target="_blank" rel="noopener">UF/IFAS</a></li>
+						</ul>
+					</div>
+					<div>
+						<h5>Policy</h5>
+						<ul class="uk-list">
+							<li><a href="https://accessibility.ufl.edu/" target="_blank" rel="noopener">Accessibility</a></li>
+							<li><a href="https://privacy.ufl.edu/privacy-policies-and-procedures/onlineinternet-privacy-statement/" target="_blank" rel="noopener">Privacy Statement</a></li>
+							<li><a href="https://www.ufl.edu/" target="_blank" rel="noopener">University of Florida</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>&copy; <span data-current-year>2026</span> University of Florida. UF/IFAS Extension is an Equal Opportunity Institution.</p>
+			<p class="footer-note">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>

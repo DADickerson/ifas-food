@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap');
+
+/* Table of Content
+==================================================
+	#Site Variables
+	#Site Styles
+	#UIKit Styles
+	#Page Styles
+	#Media Queries
+	#Font-Face */
+	
+
+/* #Site Variables
+================================================== */
+:root {
+  --primary: #000000;
+  --secondary: #c5c73a;
+  --light: #F5F5F5;
+  --dark: #000000;
+  --white: #ffffff;
+  --text: #000000;
+  --navigation: #ffffff;
+  
+  --primary-font: 'Montserrat', sans-serif;
+  --secondary-font: "ivystyle-tw", sans-serif;
+}
+
+
+/* #Site Styles
+================================================== */
+*				{ outline:none; }
+html, body		{ color:var(--text); font-size:16px; font-weight:500; font-family:var(--primary-font); line-height:1.5rem; }
+
+.aligncenter 	{ text-align:center; }
+.alignleft		{ text-align:left; }
+.alignright		{ text-align:right; }
+	img.aligncenter { float:none; display:block; margin:0 auto 15px; }
+	img.alignleft	{ float:left; margin-right:15px; }
+	img.alignright	{ float:right; margin-left:15px; }
+
+.w900 			{ font-weight:900; }
+.w800				{ font-weight:800; }
+.w700				{ font-weight:700; }
+.w600				{ font-weight:600; }
+.w500				{ font-weight:500; }
+.w400				{ font-weight:400; }
+.w300				{ font-weight:300; }
+.w200				{ font-weight:200; }
+.w100				{ font-weight:100; }
+
+.font6			{ font-size:0.625em; }
+.font7			{ font-size:0.750em; }
+.font8			{ font-size:0.875em; }
+.font10			{ font-size:1.0em; }
+.font12			{ font-size:1.2em; }
+.font15			{ font-size:1.5em; }
+.font18			{ font-size:1.8em; }
+.font20			{ font-size:2.0em; }
+.font25			{ font-size:2.5em; }
+.font30			{ font-size:3.0em; }
+.font35			{ font-size:3.5em; }
+.font40			{ font-size:4.0em; }
+.font45			{ font-size:4.5em; }
+
+.s1				{ letter-spacing:1px; }
+.s2				{ letter-spacing:2px; }
+.s3				{ letter-spacing:3px; }
+.s4				{ letter-spacing:4px; }
+.s5				{ letter-spacing:5px; }
+.s6				{ letter-spacing:6px; }
+.s7				{ letter-spacing:7px; }
+.s8				{ letter-spacing:8px; }
+
+.lh0			{ line-height:1em; }
+.lh1			{ line-height:1.1em; }
+.lh2			{ line-height:1.2em; }
+.lh3			{ line-height:1.3em; }
+.lh4			{ line-height:1.4em; }
+.lh5			{ line-height:1.5em; }
+.lh8			{ line-height:1.8em; }
+.lh20			{ line-height:2.0em; }
+.lh25			{ line-height:2.5em; }
+
+h1, h2, h3, h4	{ font-family:var(--secondary-font); color:inherit; line-height:1em; font-weight:700; line-height:1em; }
+
+h1				{ font-size:7.000em; line-height:.875em; color: #ffffff; font-family: var(--primary-font);}
+h2				{ font-size:3.000em; color: #000; font-family: var(--primary-font);}
+h3				{ font-size:1.825em; font-weight:500; color: #000; font-family: var(--primary-font);}
+h4				{ font-size:2.250em; font-weight:500; line-height:1em; text-transform:;color: #c6c73b; font-family: var(--primary-font);}
+h5				{ font-size:0.775em; font-weight:700; line-height:1em; text-transform:uppercase; font-family: var(--primary-font);}
+
+
+b, strong, .uk-text-bold	{ font-weight:800; }
+
+a, .uk-link		{ color:var(--primary); }
+	a:hover, .uk-link:hover { color:inherit; text-decoration:underline; }
+
+.font-secondary { font-family:var(--secondary-font); }
+
+/* #UIKit Styles
+================================================== */
+.uk-container-alt	{ padding:0 3%; }
+
+.uk-text-light		{ color:var(--light) !important; }
+.uk-text-dark 		{ color:var(--dark) !important; }
+.uk-text-contrast	{ color:var(--white) !important; }
+
+.uk-background-primary, .uk-section-primary { color:var(--white); }
+.uk-background-dark, .uk-section-dark { background:var(--dark); color:var(--white) !important; }
+.uk-background-muted, .uk-section-muted { background:var(--light); }
+
+.uk-height-1-1 { height:100%; }
+
+/* #Page Styles
+================================================== */
+.shadow { 
+	text-shadow:0 4px 12px rgba(0,0,0,.15); 
+}
+
+.header { position:absolute; top:0; left:0; width:100%; z-index:2; }
+	.header .logo { width:300px; margin-top:-10px; }
+
+.hero {
+	display:flex;
+	position: relative;
+	height:100vh;
+	background: linear-gradient(to bottom, rgba(255,0,0,0), rgba(255, 0, 0, 0));
+}
+
+.hero-overlay { background:rgba(0,0,0,.15); }
+.hero-overlay2 { background:rgba(0,0,0,.55); }
+
+.image-shape {
+	  border-radius: 25px;
+	  background-position: left top;
+	  background-repeat: repeat;
+	  padding: 100px;
+	  width: 200px;
+	  height: 125px;
+}
+
+.img:hover {
+	height: 400px;
+	width: 500px;
+}
+
+.food-title {
+	margin-left:5%;
+}
+
+input {
+	width: 25%;
+	padding: 12px 20px;
+	margin: 8px 0;
+	box-sizing: border-box;
+	background-color: rgba(255, 255, 255, 0.8);
+}
+.button {
+ border-radius: 16px;
+}
+/* #Media Queries
+================================================== */
+	@media only screen and (max-width: 1220px) {
+		h1 { font-size:4em; }
+		h2 { font-size:3em; }
+
+	}
+
+	/* Smaller than standard 960 (devices and browsers) */
+	@media only screen and (max-width: 959px) {
+		h1 { font-size:3.50em; }
+		h2 { font-size:2.25em; }
+		
+	}
+
+	/* Tablet Portrait size to standard 960 (devices and browsers) */
+	@media only screen and (min-width: 768px) and (max-width: 959px) {}
+
+	/* All Mobile Sizes (devices and browser) */
+	@media only screen and (max-width: 767px) {
+		h1 { font-size:3em; }
+		h2 { font-size:2em; }
+		
+		input {
+			width: 55%;
+			padding: 12px 20px;
+			margin: 8px 0;
+			box-sizing: border-box;
+			background-color: rgba(255, 255, 255, 0.8);
+		}
+
+		.header .logo { width:200px; margin-top:-8px; }
+		
+	}
+
+	/* Mobile Landscape Size to Tablet Portrait (devices and browsers) */
+	@media only screen and (min-width: 480px) and (max-width: 767px) {}
+
+	/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+	@media only screen and (max-width: 479px) {
+		h1 { font-size:2.5em; }
+	}
+
+
+/* #Font-Face
+================================================== */
+/* 	This is the proper syntax for an @font-face file
+		Just create a "fonts" folder at the root,
+		copy your FontName into code below and remove
+		comment brackets */
+
+/*	@font-face {
+		font-family: 'FontName';
+		src: url('../fonts/FontName.eot');
+		src: url('../fonts/FontName.eot?iefix') format('eot'),
+			 url('../fonts/FontName.woff') format('woff'),
+			 url('../fonts/FontName.ttf') format('truetype'),
+			 url('../fonts/FontName.svg#webfontZam02nTh') format('svg');
+		font-weight: normal;
+		font-style: normal; }
+*/

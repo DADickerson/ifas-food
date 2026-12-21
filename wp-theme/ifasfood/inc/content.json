@@ -1,0 +1,741 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo-card-whole.png",
+                "alt": "UF/IFAS Extension Family Nutrition Program"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Recipes",
+                            "url": "#recipes"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Savings Hacks",
+                            "url": "#savings"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Storage Tips",
+                            "url": "#storage"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Get Tips",
+                            "url": "#signup"
+                        }
+                    }
+                }
+            ],
+            "link_url_2": "#mobile-menu",
+            "items_2": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Recipes",
+                            "url": "#recipes"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Savings Hacks",
+                            "url": "#savings"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Storage Tips",
+                            "url": "#storage"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Get Tips",
+                            "url": "#signup"
+                        }
+                    }
+                }
+            ]
+        },
+        "footer": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo-card-whole.png",
+                "alt": "UF/IFAS Extension Family Nutrition Program"
+            },
+            "text": "Grow &middot; Shop &middot; Cook &middot; Eat",
+            "heading": "On This Page",
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Recipes",
+                            "url": "#recipes"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Savings Hacks",
+                            "url": "#savings"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Storage Tips",
+                            "url": "#storage"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Get Tips",
+                            "url": "#signup"
+                        }
+                    }
+                }
+            ],
+            "items_2": [
+                {
+                    "heading": "UF/IFAS Extension",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Find Your Local Office",
+                                    "url": "https://sfyl.ifas.ufl.edu/find-your-local-office/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Solutions for Your Life",
+                                    "url": "https://sfyl.ifas.ufl.edu/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Ask IFAS (EDIS)",
+                                    "url": "https://edis.ifas.ufl.edu/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "UF/IFAS",
+                                    "url": "https://ifas.ufl.edu/"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "heading": "Policy",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Accessibility",
+                                    "url": "https://accessibility.ufl.edu/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Privacy Statement",
+                                    "url": "https://privacy.ufl.edu/privacy-policies-and-procedures/onlineinternet-privacy-statement/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "University of Florida",
+                                    "url": "https://www.ufl.edu/"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "text_2": "2026",
+            "text_3": "University of Florida. UF/IFAS Extension is an Equal Opportunity Institution.",
+            "text_4": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Tasty recipes, savings hacks and food storage tips from the UF/IFAS Extension Family Nutrition Program.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "heading": "<span>Add</span> <span class=\"font-secondary\">Color</span> <span>to Life</span>",
+                    "heading_2": "Get simple, quick tips now and then.",
+                    "text": "Please enter a valid email address.",
+                    "text_2": "Thanks! You&rsquo;re signed up for simple, quick tips."
+                },
+                {
+                    "acf_fc_layout": "intro",
+                    "heading": "<span class=\"font-secondary\">Bringing You</span> <span class=\"intro-sub\">Helpful Resources</span>"
+                },
+                {
+                    "acf_fc_layout": "recipes",
+                    "heading": "Tasty Recipes",
+                    "items": [
+                        {
+                            "link_url": "#modal-apple-nachos",
+                            "aria_label": "View the Apple Nachos recipe",
+                            "image": {
+                                "$img": "images/web/apple-nachos.jpg",
+                                "alt": "Apple Nachos"
+                            },
+                            "link": {
+                                "$link": {
+                                    "title": "Apple Nachos",
+                                    "url": "#modal-apple-nachos"
+                                }
+                            },
+                            "data_like": "apple-nachos",
+                            "aria_label_2": "Like Apple Nachos",
+                            "link_url_2": "#modal-apple-nachos",
+                            "aria_label_3": "View Apple Nachos"
+                        },
+                        {
+                            "link_url": "#modal-sausage-veggies",
+                            "aria_label": "View the One Pan Sausage & Veggies recipe",
+                            "image": {
+                                "$img": "images/web/sausage-and-veggies.jpg",
+                                "alt": "One Pan Sausage & Veggies"
+                            },
+                            "link": {
+                                "$link": {
+                                    "title": "One Pan Sausage & Veggies",
+                                    "url": "#modal-sausage-veggies"
+                                }
+                            },
+                            "data_like": "sausage-veggies",
+                            "aria_label_2": "Like One Pan Sausage & Veggies",
+                            "link_url_2": "#modal-sausage-veggies",
+                            "aria_label_3": "View One Pan Sausage & Veggies"
+                        }
+                    ],
+                    "link_url": "#modal-smoothie",
+                    "image": {
+                        "$img": "images/web/smoothie.jpg",
+                        "alt": "Smoothie for the Family"
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Smoothie for the Family",
+                            "url": "#modal-smoothie"
+                        }
+                    },
+                    "link_url_2": "#modal-smoothie"
+                },
+                {
+                    "acf_fc_layout": "modal_apple_nachos",
+                    "element_id": "modal-apple-nachos",
+                    "image": {
+                        "$img": "images/web/apple-nachos.jpg",
+                        "alt": "Apple Nachos"
+                    },
+                    "heading": "Nutrition Facts",
+                    "rows": [
+                        {
+                            "column": "Servings per container",
+                            "cell": "2"
+                        },
+                        {
+                            "column": "Serving size",
+                            "cell": "186g"
+                        },
+                        {
+                            "column": "Calories",
+                            "cell": "470"
+                        },
+                        {
+                            "column": "Total fat",
+                            "cell": "33g (42%)"
+                        },
+                        {
+                            "column": "Saturated fat",
+                            "cell": "10g (49%)"
+                        },
+                        {
+                            "column": "Trans fat",
+                            "cell": "0g"
+                        },
+                        {
+                            "column": "Cholesterol",
+                            "cell": "0mg (0%)"
+                        },
+                        {
+                            "column": "Sodium",
+                            "cell": "15mg (0%)"
+                        },
+                        {
+                            "column": "Total carbohydrate",
+                            "cell": "44g (16%)"
+                        },
+                        {
+                            "column": "Dietary fiber",
+                            "cell": "8g (28%)"
+                        },
+                        {
+                            "column": "Total sugars",
+                            "cell": "31g"
+                        },
+                        {
+                            "column": "Added sugars",
+                            "cell": "16g (32%)"
+                        },
+                        {
+                            "column": "Protein",
+                            "cell": "12g (23%)"
+                        },
+                        {
+                            "column": "Vitamin D",
+                            "cell": "0mcg (0%)"
+                        },
+                        {
+                            "column": "Calcium",
+                            "cell": "80mcg (6%)"
+                        },
+                        {
+                            "column": "Iron",
+                            "cell": "3mg (18%)"
+                        },
+                        {
+                            "column": "Potassium",
+                            "cell": "500mg (11%)"
+                        }
+                    ],
+                    "heading_2": "Apple Nachos",
+                    "items": [
+                        {
+                            "text": "<strong>Prep time:</strong> TBD"
+                        },
+                        {
+                            "text": "<strong>Cooking time:</strong> TBD"
+                        }
+                    ],
+                    "heading_3": "Ingredients",
+                    "items_2": [
+                        {
+                            "item": "2 cup slices raw apples with skin"
+                        },
+                        {
+                            "item": "1/4 cup peanut butter, smooth style, without salt"
+                        },
+                        {
+                            "item": "1/4 cup Hershey&rsquo;s Special Dark Chocolate Chips"
+                        },
+                        {
+                            "item": "1/4 cup slivered almonds"
+                        },
+                        {
+                            "item": "1 tsp ground cinnamon"
+                        }
+                    ],
+                    "heading_4": "Instructions",
+                    "items_3": [
+                        {
+                            "item": "Wash and slice apples however you prefer."
+                        },
+                        {
+                            "item": "Microwave nut butter for about 20&ndash;30 seconds."
+                        },
+                        {
+                            "item": "On a serving plate, lay your apple slices in a single layer around the outside edge."
+                        },
+                        {
+                            "item": "Then layer another small layer over those but towards the inside center of the plate (like shown in the picture above)."
+                        },
+                        {
+                            "item": "Drizzle the nut butter in a circular motion, from the middle of the plate to the outside edge."
+                        },
+                        {
+                            "item": "Top with chocolate chips, almonds, and a sprinkle of cinnamon (or whatever you&rsquo;ve chosen to use as your toppings)."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "modal_sausage_veggies",
+                    "image": {
+                        "$img": "images/web/sausage-and-veggies.jpg",
+                        "alt": "One Pan Sausage & Veggies"
+                    },
+                    "heading": "One Pan Sausage &amp; Veggies",
+                    "items": [
+                        {
+                            "text": "<strong>Prep time:</strong> 10 minutes"
+                        },
+                        {
+                            "text": "<strong>Cooking time:</strong> 30 minutes"
+                        }
+                    ],
+                    "heading_2": "Ingredients",
+                    "items_2": [
+                        {
+                            "item": "2 mild Italian sausages"
+                        },
+                        {
+                            "item": "1 medium sweet potato"
+                        },
+                        {
+                            "item": "1/3 sweet onion"
+                        },
+                        {
+                            "item": "1 red bell pepper"
+                        },
+                        {
+                            "item": "1 small apple"
+                        },
+                        {
+                            "item": "1/2 tsp dried rosemary"
+                        },
+                        {
+                            "item": "2 tbsp cooking oil"
+                        }
+                    ],
+                    "heading_3": "Instructions",
+                    "items_3": [
+                        {
+                            "item": "Cut sausage, sweet potato, onion, pepper, and apple into bite-size pieces and place into a baking dish. Add rosemary and drizzle with oil."
+                        },
+                        {
+                            "item": "Bake at 375&deg;F until sausage is cooked and you can pierce the sweet potato easily with a fork, about 30 minutes."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "modal_apple_nachos",
+                    "element_id": "modal-smoothie",
+                    "image": {
+                        "$img": "images/web/smoothie.jpg",
+                        "alt": "Smoothie for the Family"
+                    },
+                    "heading": "Nutrition Facts",
+                    "rows": [
+                        {
+                            "column": "Yield",
+                            "cell": "1"
+                        },
+                        {
+                            "column": "Serving size",
+                            "cell": "1"
+                        },
+                        {
+                            "column": "Calories",
+                            "cell": "437"
+                        },
+                        {
+                            "column": "Total fat",
+                            "cell": "4g"
+                        },
+                        {
+                            "column": "Saturated fat",
+                            "cell": "0g"
+                        },
+                        {
+                            "column": "Trans fat",
+                            "cell": "0g"
+                        },
+                        {
+                            "column": "Unsaturated fat",
+                            "cell": "3g"
+                        },
+                        {
+                            "column": "Cholesterol",
+                            "cell": "5mg"
+                        },
+                        {
+                            "column": "Sodium",
+                            "cell": "176mg"
+                        },
+                        {
+                            "column": "Carbohydrates",
+                            "cell": "76g"
+                        },
+                        {
+                            "column": "Fiber",
+                            "cell": "11g"
+                        },
+                        {
+                            "column": "Sugar",
+                            "cell": "40g"
+                        },
+                        {
+                            "column": "Protein",
+                            "cell": "31g"
+                        }
+                    ],
+                    "heading_2": "Smoothie for the Family",
+                    "items": [
+                        {
+                            "text": "<strong>Prep time:</strong> 2 minutes"
+                        },
+                        {
+                            "text": "<strong>Cooking time:</strong> 2 minutes"
+                        }
+                    ],
+                    "heading_3": "Ingredients",
+                    "items_2": [
+                        {
+                            "item": "1 cup rice milk"
+                        },
+                        {
+                            "item": "1 cup kale"
+                        },
+                        {
+                            "item": "1 banana"
+                        },
+                        {
+                            "item": "&frac12; cup blueberries"
+                        },
+                        {
+                            "item": "&frac12; cup strawberries"
+                        },
+                        {
+                            "item": "1 scoop plant-based protein powder"
+                        },
+                        {
+                            "item": "1 teaspoon liquid ionic minerals"
+                        }
+                    ],
+                    "heading_4": "Instructions",
+                    "items_3": [
+                        {
+                            "item": "Add the ingredients to your blender and blend for about 1 minute until you reach your desired consistency."
+                        },
+                        {
+                            "item": "You may use additional berries as toppers."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "savings_hacks_click_a_topic_to_o",
+                    "image": {
+                        "$img": "images/web/savings-hack.jpg",
+                        "alt": "A family grilling dinner outdoors"
+                    },
+                    "heading": "Savings Hacks",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Best Days To Shop",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Optimizing Coupons",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Plan meals around what&rsquo;s on sale, then check the store app and weekly flyer for digital coupons before you go.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Ins & Outs of Supermarkets",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Compare the unit price on the shelf tag, and look at store brands &mdash; they are often the same quality for less.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Produce Secrets",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Buy fruits and vegetables that are in season. Frozen and canned produce (with no added sugar or salt) is just as nutritious and lasts longer.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Avoid Grocery Traps",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Shop with a list, try not to shop hungry, and remember that the end-of-aisle displays aren&rsquo;t always the best deals.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "storage",
+                    "heading": "Food Storage Tips",
+                    "items": [
+                        {
+                            "link_url": "#modal-berries",
+                            "aria_label": "View the Prepping Berries for Storage recipe",
+                            "image": {
+                                "$img": "images/web/berries.jpg",
+                                "alt": "Prepping Berries for Storage"
+                            },
+                            "link": {
+                                "$link": {
+                                    "title": "Prepping Berries for Storage",
+                                    "url": "#modal-berries"
+                                }
+                            },
+                            "data_like": "berries",
+                            "aria_label_2": "Like Prepping Berries for Storage",
+                            "link_url_2": "#modal-berries",
+                            "aria_label_3": "View Prepping Berries for Storage"
+                        },
+                        {
+                            "link_url": "#modal-washing",
+                            "aria_label": "View the Washing Veggies recipe",
+                            "image": {
+                                "$img": "images/web/washing-veggies.jpg",
+                                "alt": "Washing Veggies"
+                            },
+                            "link": {
+                                "$link": {
+                                    "title": "Washing Veggies",
+                                    "url": "#modal-washing"
+                                }
+                            },
+                            "data_like": "washing",
+                            "aria_label_2": "Like Washing Veggies",
+                            "link_url_2": "#modal-washing",
+                            "aria_label_3": "View Washing Veggies"
+                        }
+                    ],
+                    "link_url": "#modal-storage",
+                    "image": {
+                        "$img": "images/web/storage-tips.jpg",
+                        "alt": "Storage Tips"
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Storage Tips",
+                            "url": "#modal-storage"
+                        }
+                    },
+                    "link_url_2": "#modal-storage"
+                },
+                {
+                    "acf_fc_layout": "modal_berries",
+                    "element_id": "modal-berries",
+                    "image": {
+                        "$img": "images/web/berries.jpg",
+                        "alt": "Prepping Berries for Storage"
+                    },
+                    "heading": "Prepping Berries for Storage",
+                    "items": [
+                        {
+                            "item": "Sort berries as soon as you get home and remove any that are soft or moldy."
+                        },
+                        {
+                            "item": "Store them unwashed in the refrigerator, in a container lined with a paper towel."
+                        },
+                        {
+                            "item": "Rinse berries under cool running water just before eating &mdash; washing them early makes them spoil faster."
+                        },
+                        {
+                            "item": "Eat within a few days for the best flavor."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "modal_berries",
+                    "element_id": "modal-washing",
+                    "image": {
+                        "$img": "images/web/washing-veggies.jpg",
+                        "alt": "Washing Veggies"
+                    },
+                    "heading": "Washing Veggies",
+                    "items": [
+                        {
+                            "item": "Wash your hands for 20 seconds before handling fresh produce."
+                        },
+                        {
+                            "item": "Rinse fruits and vegetables under cool running water. Soap or bleach is not needed."
+                        },
+                        {
+                            "item": "Scrub firm produce such as potatoes, carrots and melons with a clean vegetable brush."
+                        },
+                        {
+                            "item": "Wash produce even if you plan to peel it, then dry it with a clean towel."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "modal_storage",
+                    "image": {
+                        "$img": "images/web/storage-tips.jpg",
+                        "alt": "Storage Tips"
+                    },
+                    "heading": "Storage Tips",
+                    "items": [
+                        {
+                            "item": "Keep your refrigerator at 40&deg;F or below."
+                        },
+                        {
+                            "item": "Store raw meat, poultry and seafood in sealed containers on the bottom shelf."
+                        },
+                        {
+                            "item": "Use the &ldquo;first in, first out&rdquo; rule: move older food to the front."
+                        },
+                        {
+                            "item": "Keep potatoes and onions in a cool, dark place &mdash; but not together."
+                        },
+                        {
+                            "item": "Label leftovers with the date and eat them within 3&ndash;4 days."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "email_sign_up",
+                    "heading": "Get simple, quick tips now and then.",
+                    "text": "Recipes, money-saving ideas and food tips &mdash; straight to your inbox.",
+                    "text_2": "Please enter a valid email address.",
+                    "text_3": "Thanks! You&rsquo;re signed up for simple, quick tips."
+                }
+            ]
+        }
+    }
+}
